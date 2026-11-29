@@ -3,32 +3,32 @@
   "startedAt": "2026/09/14 14:17:57",
   "startedAtMs": 1789366677096,
   "currentSession": {
-    "id": "session-1795339906108-0hvu2s",
-    "startedAt": "2026/11/22 17:31:46",
-    "startedAtMs": 1795339906108,
+    "id": "session-1795942719863-3rs6a0",
+    "startedAt": "2026/11/29 16:58:39",
+    "startedAtMs": 1795942719863,
     "reason": "store-open"
   },
   "totals": {
-    "recordedDraws": 1260,
+    "recordedDraws": 1370,
     "sessionDraws": 390,
     "maxDailyDraws": 390,
-    "totalSpent": 54971200,
+    "totalSpent": 59791200,
     "maxDailySpent": 15955200,
-    "totalWins": 740,
-    "players": 110
+    "totalWins": 799,
+    "players": 116
   },
   "players": [
     {
       "key": "希珞",
       "name": "希珞",
-      "totalDraws": 87,
+      "totalDraws": 91,
       "sessionDraws": 56,
       "maxDailyDraws": 56,
-      "totalSpent": 3364000,
+      "totalSpent": 3464000,
       "maxDailySpent": 2338000,
-      "wins": 45,
-      "latestAt": "2026/11/01 20:02:04",
-      "latestAtMs": 1793534524942
+      "wins": 47,
+      "latestAt": "2026/11/29 20:38:37",
+      "latestAtMs": 1795955917198
     },
     {
       "key": "夜蛾",
@@ -48,11 +48,11 @@
       "totalDraws": 7,
       "sessionDraws": 5,
       "maxDailyDraws": 5,
-      "totalSpent": 550000,
+      "totalSpent": 750000,
       "maxDailySpent": 230000,
       "wins": 4,
-      "latestAt": "2026/11/22 20:33:41",
-      "latestAtMs": 1795350821308
+      "latestAt": "2026/11/29 18:32:52",
+      "latestAtMs": 1795948372976
     },
     {
       "key": "脆果",
@@ -408,11 +408,11 @@
       "totalDraws": 2,
       "sessionDraws": 1,
       "maxDailyDraws": 1,
-      "totalSpent": 149200,
-      "maxDailySpent": 30000,
+      "totalSpent": 199200,
+      "maxDailySpent": 50000,
       "wins": 1,
-      "latestAt": "2026/11/22 19:42:40",
-      "latestAtMs": 1795347760920
+      "latestAt": "2026/11/29 19:22:49",
+      "latestAtMs": 1795951369849
     },
     {
       "key": "參參@巴哈姆特",
@@ -609,14 +609,14 @@
     {
       "key": "心之痕@火神",
       "name": "心之痕@火神",
-      "totalDraws": 26,
+      "totalDraws": 30,
       "sessionDraws": 13,
       "maxDailyDraws": 13,
-      "totalSpent": 650000,
+      "totalSpent": 800000,
       "maxDailySpent": 550000,
-      "wins": 15,
-      "latestAt": "2026/11/22 19:53:58",
-      "latestAtMs": 1795348438451
+      "wins": 16,
+      "latestAt": "2026/11/29 19:33:17",
+      "latestAtMs": 1795951997129
     },
     {
       "key": "akitsu",
@@ -777,14 +777,14 @@
     {
       "key": "脆果@利維坦",
       "name": "脆果@利維坦",
-      "totalDraws": 54,
+      "totalDraws": 67,
       "sessionDraws": 13,
       "maxDailyDraws": 13,
-      "totalSpent": 2079200,
+      "totalSpent": 2579200,
       "maxDailySpent": 510000,
-      "wins": 34,
-      "latestAt": "2026/11/22 18:35:12",
-      "latestAtMs": 1795343712341
+      "wins": 41,
+      "latestAt": "2026/11/29 18:16:21",
+      "latestAtMs": 1795947381123
     },
     {
       "key": "愛德華@風神",
@@ -1029,14 +1029,14 @@
     {
       "key": "鳳火",
       "name": "鳳火",
-      "totalDraws": 22,
+      "totalDraws": 29,
       "sessionDraws": 12,
       "maxDailyDraws": 12,
-      "totalSpent": 900000,
+      "totalSpent": 1150000,
       "maxDailySpent": 500000,
-      "wins": 13,
-      "latestAt": "2026/11/22 18:22:18",
-      "latestAtMs": 1795342938029
+      "wins": 18,
+      "latestAt": "2026/11/29 18:20:38",
+      "latestAtMs": 1795947638776
     },
     {
       "key": "寶可可@巴哈",
@@ -1185,14 +1185,14 @@
     {
       "key": "塗鴉丶",
       "name": "塗鴉丶",
-      "totalDraws": 66,
+      "totalDraws": 87,
       "sessionDraws": 66,
       "maxDailyDraws": 66,
-      "totalSpent": 1600000,
+      "totalSpent": 2400000,
       "maxDailySpent": 1600000,
-      "wins": 42,
-      "latestAt": "2026/11/22 18:57:33",
-      "latestAtMs": 1795345053271
+      "wins": 51,
+      "latestAt": "2026/11/29 18:57:58",
+      "latestAtMs": 1795949878750
     },
     {
       "key": "塗鴉",
@@ -1212,11 +1212,11 @@
       "totalDraws": 1,
       "sessionDraws": 1,
       "maxDailyDraws": 1,
-      "totalSpent": 72000,
+      "totalSpent": 88000,
       "maxDailySpent": 72000,
       "wins": 1,
-      "latestAt": "2026/11/22 19:00:04",
-      "latestAtMs": 1795345204788
+      "latestAt": "2026/11/29 19:30:48",
+      "latestAtMs": 1795951848218
     },
     {
       "key": "血倩@水神",
@@ -1337,8 +1337,80 @@
       "wins": 8,
       "latestAt": "2026/11/22 21:07:19",
       "latestAtMs": 1795352839661
+    },
+    {
+      "key": "彌生@巴哈姆特",
+      "name": "彌生@巴哈姆特",
+      "totalDraws": 2,
+      "sessionDraws": 2,
+      "maxDailyDraws": 2,
+      "totalSpent": 114000,
+      "maxDailySpent": 114000,
+      "wins": 0,
+      "latestAt": "2026/11/29 18:31:44",
+      "latestAtMs": 1795948304486
+    },
+    {
+      "key": "血之蒼雨@巴哈姆特",
+      "name": "血之蒼雨@巴哈姆特",
+      "totalDraws": 0,
+      "sessionDraws": 0,
+      "maxDailyDraws": 0,
+      "totalSpent": 16000,
+      "maxDailySpent": 16000,
+      "wins": 0,
+      "latestAt": "2026/11/29 18:44:11",
+      "latestAtMs": 1795949051918
+    },
+    {
+      "key": "林老奶奶@風神",
+      "name": "林老奶奶@風神",
+      "totalDraws": 3,
+      "sessionDraws": 3,
+      "maxDailyDraws": 3,
+      "totalSpent": 100000,
+      "maxDailySpent": 100000,
+      "wins": 2,
+      "latestAt": "2026/11/29 19:23:25",
+      "latestAtMs": 1795951405656
+    },
+    {
+      "key": "果果",
+      "name": "果果",
+      "totalDraws": 1,
+      "sessionDraws": 1,
+      "maxDailyDraws": 1,
+      "totalSpent": 50000,
+      "maxDailySpent": 50000,
+      "wins": 1,
+      "latestAt": "2026/11/29 19:36:06",
+      "latestAtMs": 1795952166628
+    },
+    {
+      "key": "螢火蟲@水神",
+      "name": "螢火蟲@水神",
+      "totalDraws": 48,
+      "sessionDraws": 48,
+      "maxDailyDraws": 48,
+      "totalSpent": 2136000,
+      "maxDailySpent": 2136000,
+      "wins": 27,
+      "latestAt": "2026/11/29 21:01:18",
+      "latestAtMs": 1795957278695
+    },
+    {
+      "key": "巴那那",
+      "name": "巴那那",
+      "totalDraws": 7,
+      "sessionDraws": 7,
+      "maxDailyDraws": 7,
+      "totalSpent": 338000,
+      "maxDailySpent": 338000,
+      "wins": 5,
+      "latestAt": "2026/11/29 20:22:50",
+      "latestAtMs": 1795954970363
     }
   ],
-  "generatedAt": "2026/11/22 21:27:29",
-  "generatedAtMs": 1795354049603
+  "generatedAt": "2026/11/29 22:31:41",
+  "generatedAtMs": 1795962701939
 }
